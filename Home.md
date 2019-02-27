@@ -1,4 +1,4 @@
-** C# Syllabus:
+# C# Syllabus
    * C# control
    * C# function
    * C# arrays
